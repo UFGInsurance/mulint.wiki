@@ -21,9 +21,10 @@ _(Assuming a PR was done)_
 - [ ] The API is using common types that have been defined and is not duplicating effort that has already been done.
 - [ ] The mock server is turned on for the API.
 - [ ] We should only communicate over HTTPS unless there is a compelling reason (legacy service, etc.).
+- [ ] Run the project in Anypoint Studio and try a GET (if implemented). Stop the project.
 - [ ] Run a `mvn clean package` on the project from command line, verify all tests pass and there are no errors.
   - You may need to pass in arguments for mule.env and https.port (`mvn clean package -Dmule.env=local -Dhttps.port=8443`)
 - [ ] Flows and flow components should be named accordingly so that it can be quickly determined what it is doing (Transform Message = bad, Transform SOAP Request, Create SOAP Request = good)
 - [ ] It is highly suggested that the API use the common-dataweave project / jar for transformations.
-- [ ] Validate that transform types match RAML types on response
+- [ ] Validate that transform types match RAML types on response.
 - [ ] A Team City build configuration should be created for the API that is being reviewed.
