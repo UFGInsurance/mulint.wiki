@@ -1,7 +1,7 @@
-# Developer Pre-review Checklist
+# Developer Pre-review Checklist for Push to Dev Review
 
-_(Assuming a PR was done)_
-
+- [x] The code has been checked into GitHub, into the correct feature branch (standard PR process).
+- [x] A GitHub Pull Request is made to have the API reviewed. 
 - [ ] Run the current release of mulint and review any warnings or errors.
 - [ ] Verify that .project and .classpath files are not in GitHub (mulint does validate that .gitignore ignores them).
 - [ ] MUnit tests exist for as appropriate for API functionality. 
