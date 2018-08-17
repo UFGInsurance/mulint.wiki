@@ -22,6 +22,7 @@
 - [ ] Run a `mvn clean package` on the project from command line, verify all tests pass and there are no errors.
   - You may need to pass in arguments for mule.env and https.port (`mvn clean package -Dmule.env=local -Dhttps.port=8443`)
 - [ ] Flows and flow components should be named accordingly so that it can be quickly determined what it is doing (Transform Message = bad, Transform SOAP Request, Create SOAP Request = good)
+- [ ] DataWeave has been placed in external files and not done inline.
 - [ ] It is highly suggested that the API use the common-dataweave project / jar for transformations.
 - [ ] Validate that transform types match RAML types on response.
 - [ ] A Team City build configuration should be created for the API that is being reviewed.
