@@ -3,6 +3,8 @@
 - [x] The code has been checked into GitHub, into the correct feature branch (standard PR process).
 - [x] A GitHub Pull Request is made to have the API reviewed. 
 - [ ] Run the current release of mulint and review any warnings or errors.
+- [ ] If a cloud deployment, in the org.mule.tools.maven plugin, verify that the anypoint.platform.client_id and anypoint.platform.client_secret are using placeholders.
+- [ ] If a cloud deployment, verify there are no properties for anypoint.platform.client_id and anypoint.platform.client_secret. These are added by TeamCity and should never be stored in a project.
 - [ ] Verify that .project and .classpath files are not in GitHub (mulint does validate that .gitignore ignores them).
 - [ ] MUnit tests exist for as appropriate for API functionality. 
 - [ ] The API adhere to the [security standards](https://ufginsurance.atlassian.net/wiki/spaces/IS/pages/23757095/Security+Standards) (including: TLS 1.2 is used for all communication. Both REST and SOAP integrations).
