@@ -3,7 +3,7 @@
 - [x] The code has been checked into GitHub, into the correct feature branch (standard PR process).
 - [x] A GitHub Pull Request is made to have the API reviewed. 
 - [ ] Run the current release of mulint and review any warnings or errors.
-- [ ] Verify that the maven version number fo the artifact has been changed if this is not the first release.
+- [ ] Verify that the maven version number of the artifact has been changed if this is not the first release.
 - [ ] Verify that .project and .classpath files are not in GitHub (mulint does validate that .gitignore ignores them).
 - [ ] MUnit tests exist for as appropriate for API functionality. 
 - [ ] The API adhere to the [security standards](https://ufginsurance.atlassian.net/wiki/spaces/IS/pages/23757095/Security+Standards) (including: TLS 1.2 is used for all communication. Both REST and SOAP integrations).
