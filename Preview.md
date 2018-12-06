@@ -47,3 +47,4 @@
 - :smile_cat: No mule.env environment variable should be defined in mule-app.properties (this file is generated from editing mule-project.xml)
 - [ ] It is highly suggested that the API use the common-dataweave project / jar for transformations.
 - [ ] A Team City build configuration should be created for the API that is being reviewed.
+- [ ] **NO** passwords should be put into source control. Use property placeholders. Check api.Local.properties in particular. *(mulint does a cursory check)*
